@@ -1,9 +1,7 @@
 # Learning basic infrastructure-as-code skills
-![proc-style](https://xxxxxxxx)
-
+![proc-style](https://user-images.githubusercontent.com/129726604/232220805-a85612ab-634e-452e-93af-1e436c31f98a.jpg)
 **and**
-
-![decl-style](https://xxxxxxxx)
+![decl-style](https://user-images.githubusercontent.com/129726604/232221309-9114dfcf-bc44-41ec-b411-b753a61266ed.jpg)
 ## Why should we study AUTOMATION SKILLS now??
 As you guys may have noticed, this world is going to be transformed into something like a **dystopia** based society sooner or later...., so we are forced to be get accustomed to it.  
 And I came to the conclusion that **AUTOMATION** is one of the most important skills in order to avoid poverty and keep getting income.  
