@@ -1,5 +1,6 @@
 # Deploying WordPress via shell script and aws commands (required to login to web and db server)
 ![aws-icons-01](https://user-images.githubusercontent.com/129726604/232223039-678c4a6b-9141-4747-af98-1930d62f968c.jpg)
+
 **Architecture Diagram :**
 ![aws-arch-01](https://user-images.githubusercontent.com/129726604/232223055-0b751c30-ebc9-4b4f-b06a-b11bea908bcf.jpg)
 ## Create basic VPC and basic EC2 instances into your AWS account
