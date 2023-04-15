@@ -1,5 +1,5 @@
 # Deploying WordPress via user data and shell script (very easy and fast method)
-![aws-icons](https://xxxxxxx)
+![aws-icons-01](https://user-images.githubusercontent.com/129726604/232222741-07b5615b-c2a7-4daf-93ff-c21c99e9eb92.jpg)
 ## To complete set up with just one command execution
 This method will conduct the following steps at once :
 * Creating VPC, dependencies, web server and database server into your AWS account
@@ -7,7 +7,7 @@ This method will conduct the following steps at once :
 * Installing apache, php, and WordPress to the web server, along with completing the rest of the set up
 
 **Architecture Diagram :**
-![aws-icons](https://xxxxxxxx)
+![aws-arch-01](https://user-images.githubusercontent.com/129726604/232222845-03ef238b-0a99-4a2c-a67f-2b12f4490669.jpg)
 ### @aws-cli container
 1. Create web server setting script into the `~/workdir` directory
 
