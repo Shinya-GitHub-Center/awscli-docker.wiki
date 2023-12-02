@@ -1,5 +1,8 @@
 # Step by Step Lecture Wiki : Let's study a basic IaaS skill by installing commonly used software
 
+## Preparation
+Recommend to use my [awscli-docker](https://github.com/Shinya-GitHub-Center/awscli-docker) to comfortably proceed these step-by-step lecture.
+
 ## Step 1
 Create your first AWS account, followed by creating a new IAM user
 
