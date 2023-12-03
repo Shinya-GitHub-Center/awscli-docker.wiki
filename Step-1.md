@@ -52,7 +52,7 @@
 ## How to sign in to AWS console (GUI) as a created IAM user
 
 1. Go to the url `https://<your_12_digits_root_user's_account_ID>.signin.aws.amazon.com/console`
-2. Set the User Name & Password (both as created IAM user)
+2. Set the User Name & Password (both as a created IAM user)
 3. Click `Sign in`
 
 ## How to sign in to Command Line Interface (AWS CLI) as a created IAM user
