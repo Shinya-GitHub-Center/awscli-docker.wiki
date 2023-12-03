@@ -47,16 +47,16 @@
 18. Click `Download .csv file` to store this access key's information (**this process is very important since this info will not be displayed again!!**)
 19. Click `Done`
 
-- (I personally don't recommend to enable `IAM Identity Center` - which is different from a regular IAM system, since the `IAM Identity Center` is made for a single sign-in-oriented philosophy and will bundle and link many things on your account - not good for now for beginners...)
+- (I personally don't recommend to enable `IAM Identity Center` - which is different from a regular IAM system, since the `IAM Identity Center` is made for a single-sign-in-oriented philosophy and will bundle and link many things on your account - not good for now for beginners...)
 
 ## How to sign in to AWS console (GUI) as a created IAM user
 
 1. Go to the url `https://<your_12_digits_root_user's_account_ID>.signin.aws.amazon.com/console`
-2. Set the User Name & Password (both for created IAM user)
+2. Set the User Name & Password (both as created IAM user)
 3. Click `Sign in`
 
 ## How to sign in to Command Line Interface (AWS CLI) as a created IAM user
 
 1. Please use [my repository](https://github.com/Shinya-GitHub-Center/awscli-docker) for AWS CLI
-2. Set the `Access key ID` and `Secret access key` (both are written in the previously downloaded .csv file) into the `.env` file
+2. Set your `Access key ID` and `Secret access key` (both are written in the previously downloaded .csv file) into the `.env` file
 3. Set your preferred default region to the `.env` file as well.
