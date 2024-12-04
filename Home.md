@@ -10,6 +10,3 @@ Create your first AWS account, followed by creating a new IAM user
 Study and deploy a simple web-db style architecture over AWS cloud, via WordPress installation.
 
 (If you are interested in WordPress data migration between local (docker) and cloud server, please refer to this [Wiki site](https://github.com/Shinya-GitHub-Center/wordpress-local-docker/wiki)!)
-
-## Step 4 ~
-Deploying WordPress via AWS CloudFormation (Under Construction)
